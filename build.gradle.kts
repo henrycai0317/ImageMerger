@@ -29,6 +29,7 @@ compose.desktop {
             packageVersion = "1.0.0"
             macOS {
                 bundleID = "tool.imagemerger"
+                iconFile.set(project.file("icons/ImageMerger.icns"))
             }
         }
     }
